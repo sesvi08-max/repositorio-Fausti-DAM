@@ -20,6 +20,13 @@
 + Juan
 
   -[x]#739
-  -[]#720
+  -[ ]#720
 
   :+1:
+  :skull:
+
+  >[!NOTE]
+  >[!TIP}
+  >[!WARNING]
+  >[!IMPORTANT]
+  >[!CAUTION]
